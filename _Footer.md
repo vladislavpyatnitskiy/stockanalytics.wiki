@@ -6,6 +6,8 @@ R code: `cor()`
 
 R code: `summary(lm(formula = ~)`
 
+## Beta
+
 # Normality test
 
 ## Jacque-Bera test
