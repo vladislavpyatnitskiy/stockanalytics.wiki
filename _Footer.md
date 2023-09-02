@@ -1,8 +1,8 @@
-## Correlation
+# Correlation
 
 R code: `cor()`
 
-## Regression
+# Regression
 
 R code: `summary(lm(formula = ~)`
 
