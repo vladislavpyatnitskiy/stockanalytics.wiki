@@ -15,3 +15,5 @@ R code: `summary(lm(formula = ~)`
 ## Shapiro test
 
 ## Kolmogorov test
+
+# Stock Performance Assessment
