@@ -44,14 +44,18 @@ R code: `summary(lm(formula = ~)`
 
 ## Jacque-Bera test
 
-* R script: `jarqueberaTest` or `jbTest`
+Mostly used by economists.
+
+* R script: `jarqueberaTest()` or `jbTest()`
 
 ## Shapiro test
 
-* R script: `shapiroTest`
+* R script: `shapiroTest()`
 
 ## Kolmogorov-Smirnov test
 
-* R script: `ksnormTest`
+Often used in Life Sciences.
+
+* R script: `ksnormTest()`
 
 # Stock Performance Assessment
