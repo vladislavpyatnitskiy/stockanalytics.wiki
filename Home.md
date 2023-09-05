@@ -16,6 +16,10 @@ Rarely used in Finance, but can be referred as the 'height' of distribution, rep
 
 * Default R script: `mode()` 
 
+## Standard Deviation
+
+* Default R script: `sd()` 
+
 ## Skewness
 
 Comparing to previous statistical measures, skewness can be applied to only one set at the time. However, this functional limitation is possible to overcome without any libraries using `apply()`. Otherwise, try timeSeries library with `colSkewness()`.
@@ -59,3 +63,5 @@ Often used in Life Sciences.
 * R script: `ksnormTest()`
 
 # Stock Performance Assessment
+
+## Sharpe ratio
