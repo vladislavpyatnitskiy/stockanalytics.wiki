@@ -10,6 +10,12 @@ Welcome to the stockanalytics wiki!
 
 * Default R script: `median()`
 
+## Mode
+
+Rarely used in Finance.
+
+* Default R script: `median()` 
+
 ## Skewness
 
 Comparing to previous statistical measures, skewness can be applied to only one set at the time. However, this functional limitation is possible to overcome without any libraries using `apply()`. Otherwise, try timeSeries library with `colSkewness()`.
