@@ -12,9 +12,9 @@ Welcome to the stockanalytics wiki!
 
 ## Mode
 
-Rarely used in Finance.
+Rarely used in Finance, but can be referred as the 'height' of distribution, representing the most frequent observation value.  
 
-* Default R script: `median()` 
+* Default R script: `mode()` 
 
 ## Skewness
 
