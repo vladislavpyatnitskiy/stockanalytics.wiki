@@ -12,7 +12,7 @@ Welcome to the stockanalytics wiki!
 
 ## Skewness
 
-Comparing to previous statistical measures, skewness can be applied to only one set at the time. However, this functional limitation is possible to overcome without any libraries using apply(). Otherwise, try library timeSeries with `colSkewness`.
+Comparing to previous statistical measures, skewness can be applied to only one set at the time. However, this functional limitation is possible to overcome without any libraries using `apply()`. Otherwise, try library timeSeries with `colSkewness`.
 
 * Default R script: `apply(x,2, function(col) skewness(col))`
 
