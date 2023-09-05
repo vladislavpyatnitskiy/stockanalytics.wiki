@@ -38,8 +38,14 @@ R code: `summary(lm(formula = ~)`
 
 ## Jacque-Bera test
 
+* R script: `jarqueberaTest` or `jbTest`
+
 ## Shapiro test
 
-## Kolmogorov test
+* R script: `shapiroTest`
+
+## Kolmogorov-Smirnov test
+
+* R script: `ksnormTest`
 
 # Stock Performance Assessment
