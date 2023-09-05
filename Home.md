@@ -4,11 +4,23 @@ Welcome to the stockanalytics wiki!
 
 ## Mean
 
+* Default R script: `mean()`
+
 ## Median
+
+* Default R script: `median()`
 
 ## Skewness
 
+Comparing to previous statistical measures, skewness can be applied to only one set at the time. However, this functional limitation is possible to overcome without any libraries using apply(). Otherwise, try library timeSeries with `colSkewness`.
+
+* Default R script: `apply(x,2, function(col) skewness(col))`
+
 ## Kurtosis
+
+Same story as with Skewness.
+
+* Default R script: `apply(x,2, function(col) kurtosis(col))`
 
 # Correlation
 
