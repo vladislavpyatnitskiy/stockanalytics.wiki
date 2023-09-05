@@ -1,3 +1,13 @@
+# Descriptive Statistics
+
+## Mean
+
+## Median
+
+## Skewness
+
+## Kurtosis
+
 # Correlation
 
 R code: `cor()`
