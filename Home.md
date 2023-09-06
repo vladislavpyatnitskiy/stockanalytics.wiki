@@ -18,19 +18,24 @@ Rarely used in Finance, but can be referred as the 'height' of distribution, rep
 
 ## Standard Deviation
 
-* Default R script: `sd()` 
+* Default R script: `sd()`
+* Advanced R script: `apply(x,2, function(col) sd(col))`
 
 ## Skewness
 
 Comparing to previous statistical measures, skewness can be applied to only one set at the time. However, this functional limitation is possible to overcome without any libraries using `apply()`. Otherwise, try timeSeries library with `colSkewness()`.
 
-* Default R script: `apply(x,2, function(col) skewness(col))`
+* Default R script: `skewness()`
+* fBasics library: `colSkewness()`
+* Advanced R script: `apply(x,2, function(col) skewness(col))`
 
 ## Kurtosis
 
 Same story as with Skewness.
 
-* Default R script: `apply(x,2, function(col) kurtosis(col))`
+* Default R script: `kurtosis()`
+* fBasics library: `colKurtosis()`
+* Advanced R script: `apply(x,2, function(col) kurtosis(col))`
 
 # Correlation
 
