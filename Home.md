@@ -4,17 +4,17 @@ Welcome to the stockanalytics wiki!
 
 ## Mean
 
-* Default R script: `mean()`
+* Default R script: `mean(x)`
 
 ## Median
 
-* Default R script: `median()`
+* Default R script: `median(x)` or `quantile(x, 0.5)`
 
 ## Mode
 
 Rarely used in Finance, but can be referred as the 'height' of distribution, representing the most frequent observation value.  
 
-* Default R script: `mode()` 
+* Default R script: `mode(x)` 
 
 ## Standard Deviation
 
@@ -43,7 +43,7 @@ R code: `cor()`
 
 # Regression
 
-R code: `summary(lm(formula = ~)`
+R code: `summary(lm(formula = y ~ x)`
 
 ## Beta
 
