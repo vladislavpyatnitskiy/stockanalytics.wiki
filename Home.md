@@ -57,7 +57,7 @@ Mostly used by economists.
 
 * R script: `jarqueberaTest()` or `jbTest()`
 
-## Shapiro test
+## Shapiro-Wilk test
 
 * R script: `shapiroTest()`
 
