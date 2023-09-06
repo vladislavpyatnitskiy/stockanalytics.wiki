@@ -60,6 +60,7 @@ Mostly used by economists.
 ## Shapiro-Wilk test
 
 * R script: `shapiroTest()`
+* My R script: https://github.com/vladislavpyatnitskiy/stockanalytics/blob/main/Normality%20Tests/Shapiro-Wilk%20Test.R
 
 ## Kolmogorov-Smirnov test
 
