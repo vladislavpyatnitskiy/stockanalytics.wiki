@@ -64,11 +64,11 @@ Often used in Life Sciences.
 
 # Securities & Portfolio Performance Assessment
 
-### Here are represented scripts to calculate ratios that enable to assess performance of the financial instruments. 
+Here are represented scripts to calculate ratios that enable to assess performance of the financial instruments. 
 
 ## Sharpe ratio
 
-### The most popular ratio to assess asset and portfolio performance. It is a ratio of market premium (Rp - Rf, difference between asset/portfolio return and risk free rate) and standard deviation of the asset/portfolio. The higher Sharpe, the better the performance has been for the selected period. 
+The most popular ratio to assess asset and portfolio performance. It is a ratio of market premium (Rp - Rf, difference between asset/portfolio return and risk free rate) and standard deviation of the asset/portfolio. The higher Sharpe, the better the performance has been for the selected period. 
 
 * R script: https://github.com/vladislavpyatnitskiy/stockanalytics/blob/main/Securities%20%26%20Portfolio%20Performance/Sharpe%20Ratio.R
 
