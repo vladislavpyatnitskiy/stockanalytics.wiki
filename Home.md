@@ -74,4 +74,8 @@ The most popular ratio to assess asset and portfolio performance. It is a ratio 
 
 ## Treynor ratio
 
+Alternative to Sharpe ratio, where denominator is beta of the asset/portfolio.
+
 ## Sortinto ratio
+
+The least popular ratio due to its complexity to calculate.
