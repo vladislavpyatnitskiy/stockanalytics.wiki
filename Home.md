@@ -76,6 +76,8 @@ The most popular ratio to assess asset and portfolio performance. It is a ratio 
 
 Alternative to Sharpe ratio, where denominator is beta of the asset/portfolio.
 
+* R script: https://github.com/vladislavpyatnitskiy/stockanalytics/blob/main/Securities%20%26%20Portfolio%20Performance/Treynor%20ratio.R
+
 ## Sortinto ratio
 
 The least popular ratio due to its complexity to calculate.
