@@ -37,7 +37,7 @@ Same story as with Skewness.
 * fBasics library: `colKurtosis()`
 * Advanced R script: `apply(x,2, function(col) kurtosis(col))`
 
-### Other methods
+## Other methods
 
 # Correlation
 
