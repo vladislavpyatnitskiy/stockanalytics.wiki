@@ -82,7 +82,9 @@ The most popular ratio to assess asset and portfolio performance. It is a ratio 
 
 ## 5.2 Treynor ratio
 
-Alternative to Sharpe ratio, where denominator is beta of the asset/portfolio.
+Alternative to Sharpe ratio, where denominator is beta of the asset/portfolio. 
+
+The drawback of the ratio is the unsuitability for assets with negative beta coefficient to market as it makes their values ambiguous to interpret. Meanwhile, values of the Sharpe's standard deviation can never be negative.
 
 * R script: https://github.com/vladislavpyatnitskiy/stockanalytics/blob/main/Securities%20%26%20Portfolio%20Performance/Treynor%20ratio.R
 
