@@ -5,6 +5,7 @@ Welcome to the stockanalytics wiki!
 ## 1.1 Mean
 
 * Default R script: `mean(x)`
+* Advanced R script: `apply(x,2, function(col) mean(col))`
 
 ## 1.2 Median
 
