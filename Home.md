@@ -41,7 +41,7 @@ Measures peakedness of the distribution.
 
 ## 1.7 Other methods
 
-Default R script enables to calculate statistical measures only for one array or matrix column. To overcome limitation is possible thanks to two options: either downloading package or using `apply`
+Default R script enables to calculate statistical measures only for one array or matrix column. To overcome limitation is possible thanks to two options: either downloading package or using `apply()`
 
 # 2. Correlation
 
