@@ -10,6 +10,7 @@ Welcome to the stockanalytics wiki!
 ## 1.2 Median
 
 * Default R script: `median(x)` or `quantile(x, 0.5)`
+* Advanced R script: `apply(x,2, function(col) mean(col))` or `apply(x, 2, function(col) quantile(col, 0.5))`
 
 ## 1.3 Mode
 
@@ -24,7 +25,7 @@ Rarely used in Finance, but can be referred as the 'height' of distribution, rep
 
 ## 1.5 Skewness
 
-Comparing to previous statistical measures, skewness can be applied to only one set at the time. However, this functional limitation is possible to overcome without any libraries using `apply()`. Otherwise, try timeSeries library with `colSkewness()`.
+Shows how distribution is skewed. It depends on the value that further located from the mode: further minimum value states that distribution is negatively skewed whereas further maximum values demonstrates positively skewed distribution.
 
 * Default R script: `skewness()`
 * fBasics library: `colSkewness()`
@@ -32,13 +33,15 @@ Comparing to previous statistical measures, skewness can be applied to only one 
 
 ## 1.6 Kurtosis
 
-Same story as with Skewness.
+Measures peakedness of the distribution.
 
 * Default R script: `kurtosis()`
 * fBasics library: `colKurtosis()`
 * Advanced R script: `apply(x,2, function(col) kurtosis(col))`
 
 ## 1.7 Other methods
+
+Default R script enables to calculate statistical measures only for one array or matrix column. To overcome limitation is possible thanks to two options: either downloading package or using `apply`
 
 # 2. Correlation
 
