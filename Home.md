@@ -97,3 +97,7 @@ The drawback of the ratio is the unsuitability for assets with negative beta coe
 The least popular ratio due to its complexity to calculate.
 
 * R script: https://github.com/vladislavpyatnitskiy/stockanalytics/blob/main/Securities%20%26%20Portfolio%20Performance/Sortino%20Ratio.R
+
+# References
+
+Würtz, D. et al. (2014) Basic R for Finance. publication. Zurich: Finance Online GmbH, pp. 186.
