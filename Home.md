@@ -49,7 +49,11 @@ R code: `cor()`
 
 # 3. Regression
 
-R code: `summary(lm(formula = y ~ x)`
+Regression is a great tool to find which factors indeed have an impact on dependent variable and forecast possible change. For example, how will change Oil Company price if WTI or Brent goes up. Default script enables to change variables manually when experienced econometrician would prefer packages like MuMIn, which facilitates selection of variables.
+
+• Default R script: `summary(lm(formula = y ~ x)`
+
+• R script for MuMIn package: `full.model  <- lm(Portfolio ~ GC.F + BZ.F + HG.F + SI.F, reg_df)  dredge(full.model)`
 
 ## 3.1 Beta
 
