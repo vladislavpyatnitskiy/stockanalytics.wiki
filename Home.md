@@ -53,7 +53,8 @@ Regression is a great tool to find which factors indeed have an impact on depend
 
 • Default R script: `summary(lm(formula = y ~ x)`
 
-• R script for MuMIn package: `full.model  <- lm(Portfolio ~ GC.F + BZ.F + HG.F + SI.F, reg_df)  dredge(full.model)`
+• R script for MuMIn package: `full.model  <- lm(Portfolio ~ GC.F + BZ.F + HG.F + SI.F, reg_df)
+dredge(full.model)`
 
 ## 3.1 Beta
 
