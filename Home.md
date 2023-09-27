@@ -106,3 +106,5 @@ The least popular ratio due to its complexity to calculate.
 # References
 
 Würtz, D. et al. (2014) Basic R for Finance. publication. Zurich: Finance Online GmbH, pp. 186.
+
+https://cran.r-project.org/web/packages/MuMIn/MuMIn.pdf
