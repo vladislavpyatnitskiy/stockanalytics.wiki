@@ -49,7 +49,7 @@ R code: `cor()`
 
 # 3. Regression
 
-Regression is a great tool to find which factors indeed have an impact on dependent variable and forecast possible change. For example, how will change Oil Company price if WTI or Brent goes up. Default script enables to change variables manually when experienced econometrician would prefer packages like MuMIn, which facilitates selection of variables.
+Regression is a great tool to find which factors indeed have an impact on dependent variable and forecast possible change. For example, how will change Oil Company price if WTI or Brent goes up. Default script enables to change variables manually when experienced econometrician would prefer packages like MuMIn, which facilitates selection of valid variables.
 
 • Default R script: `summary(lm(formula = y ~ x)`
 
